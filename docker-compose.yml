@@ -2,7 +2,7 @@ services:
 
  db:
    image: postgres:15-alpine
-   container_name: postgres_container
+   container_name: oxefood
    restart: always
    environment:
      POSTGRES_USER: postgres

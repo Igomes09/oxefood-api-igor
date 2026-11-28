@@ -4,13 +4,17 @@ import com.fasterxml.jackson.annotation.JsonIgnore;
 
 import br.edu.ifpe.oxefood.util.EntidadeAuditavel;
 import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
 import jakarta.persistence.ManyToOne;
+import jakarta.persistence.Table;
 import lombok.Getter;
 import lombok.Setter;
 
 
 @Getter 
 @Setter
+@Entity 
+@Table(name = "EnderecoCliente")
 public class EnderecoCliente extends EntidadeAuditavel {
 
     @JsonIgnore
